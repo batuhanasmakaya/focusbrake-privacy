@@ -1,0 +1,323 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>FocusBrake — Privacy Policy</title>
+    <meta
+      name="description"
+      content="How FocusBrake stores blocking settings and processes tab URLs locally in Chrome."
+    />
+    <!-- Keep this standalone page in sync with PRIVACY.md. -->
+    <style>
+      :root {
+        color-scheme: light dark;
+        --bg: #f6f8f6;
+        --surface: #ffffff;
+        --ink: #14201a;
+        --muted: #4c5b53;
+        --line: #dbe3dd;
+        --brand: #1f8a57;
+        --link: #176b43;
+        --accent-bg: #eef5f0;
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --bg: #0b1310;
+          --surface: #131c18;
+          --ink: #e8efea;
+          --muted: #a3b1a8;
+          --line: #26332c;
+          --brand: #45b07c;
+          --link: var(--brand);
+          --accent-bg: #16241d;
+        }
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        padding: 48px 20px 96px;
+        background: var(--bg);
+        color: var(--ink);
+        font:
+          16px/1.65 -apple-system,
+          BlinkMacSystemFont,
+          "Segoe UI",
+          system-ui,
+          sans-serif;
+        -webkit-font-smoothing: antialiased;
+      }
+      main {
+        max-width: 720px;
+        margin: 0 auto;
+      }
+      .brand {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        font-weight: 650;
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+        font-size: 13px;
+        color: var(--brand);
+        margin-bottom: 28px;
+      }
+      h1 {
+        font-size: 34px;
+        line-height: 1.15;
+        letter-spacing: -0.6px;
+        margin: 0 0 8px;
+      }
+      h2 {
+        font-size: 21px;
+        letter-spacing: -0.2px;
+        margin: 44px 0 12px;
+        padding-top: 20px;
+        border-top: 1px solid var(--line);
+      }
+      .meta {
+        color: var(--muted);
+        font-size: 14px;
+        margin: 0 0 32px;
+      }
+      .lede {
+        background: var(--accent-bg);
+        border: 1px solid var(--line);
+        border-radius: 12px;
+        padding: 20px 22px;
+        margin: 0 0 8px;
+      }
+      .lede p:last-child {
+        margin-bottom: 0;
+      }
+      table {
+        border-collapse: collapse;
+        width: 100%;
+        margin: 16px 0;
+        font-size: 15px;
+      }
+      th,
+      td {
+        text-align: left;
+        vertical-align: top;
+        padding: 10px 12px;
+        border-bottom: 1px solid var(--line);
+      }
+      thead th {
+        color: var(--muted);
+        font-weight: 600;
+        font-size: 13px;
+        text-transform: uppercase;
+        letter-spacing: 0.04em;
+      }
+      tbody th {
+        font-weight: normal;
+      }
+      code {
+        font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+        font-size: 0.9em;
+        background: var(--accent-bg);
+        border: 1px solid var(--line);
+        border-radius: 5px;
+        padding: 1px 5px;
+      }
+      ul {
+        padding-left: 22px;
+      }
+      li {
+        margin-bottom: 10px;
+      }
+      footer {
+        margin-top: 52px;
+        padding-top: 20px;
+        border-top: 1px solid var(--line);
+        color: var(--muted);
+        font-size: 14px;
+      }
+      a {
+        color: var(--link);
+        overflow-wrap: anywhere;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <div class="brand">
+        <svg width="20" height="20" viewBox="0 0 32 32" role="img" aria-label="FocusBrake">
+          <path
+            fill="currentColor"
+            fill-rule="evenodd"
+            d="M6.5 3.5H25.5A2.5 2.5 0 0 1 28 6V15C28 24.3 22.9 28.3 16 29.5 9.1 28.3 4 24.3 4 15V6A2.5 2.5 0 0 1 6.5 3.5ZM10 13A2 2 0 0 1 14 13V19A2 2 0 0 1 10 19ZM18 13A2 2 0 0 1 22 13V19A2 2 0 0 1 18 19Z"
+          />
+        </svg>
+        FocusBrake
+      </div>
+
+      <h1>Privacy Policy</h1>
+      <p class="meta">
+        This policy applies to the FocusBrake Chrome extension, version 1.1.0.
+        <strong>Effective <time datetime="2026-12-21">21 December 2026</time>.</strong>
+      </p>
+
+      <div class="lede">
+        <p>
+          FocusBrake saves your blocking settings on your device and checks tab URLs locally to
+          enforce your blocks, including YouTube Shorts. The extension keeps no browsing history,
+          uses no analytics, and sends no user data to external servers.
+        </p>
+      </div>
+
+      <h2>What FocusBrake stores</h2>
+      <p>
+        FocusBrake saves your settings in Chrome's local extension storage
+        (<code>chrome.storage.local</code>). The settings stay in your Chrome profile across browser
+        restarts. FocusBrake does not use Chrome sync and has no account or backend.
+      </p>
+      <table>
+        <thead>
+          <tr>
+            <th scope="col">Setting</th>
+            <th scope="col">What it stores</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th scope="row">Managed websites</th>
+            <td>
+              The websites you add, their hostnames, and whether each entry covers a whole website
+              or YouTube Shorts. FocusBrake also saves each entry's default name, its optional
+              custom display name, and internal identifiers for the entry and its blocking rule.
+            </td>
+          </tr>
+          <tr>
+            <th scope="row">Blocking and temporary access</th>
+            <td>
+              Whether blocking is enabled for each entry and the deadline for any active temporary
+              access period. The available periods are 5, 15 or 30 minutes. FocusBrake uses a local
+              Chrome alarm to resume blocking when the period ends.
+            </td>
+          </tr>
+          <tr>
+            <th scope="row">Intentional unlock</th>
+            <td>
+              A single preference for all sites that controls whether completely turning off a block
+              requires a two-second press and hold.
+            </td>
+          </tr>
+          <tr>
+            <th scope="row">Storage format</th>
+            <td>A version number so FocusBrake can read saved settings after updates.</td>
+          </tr>
+        </tbody>
+      </table>
+      <p>
+        A fresh install starts with an empty website list. Each new entry starts with its own
+        blocking setting off (Allowed). Turning on blocking makes it Blocked. A timed pause makes it
+        Temporarily allowed until its saved deadline. If you paste a URL to add a site, FocusBrake
+        uses it locally to identify the hostname and blocking scope. Custom display names appear in
+        FocusBrake's interface and have no effect on permissions or blocking.
+      </p>
+
+      <h2>How FocusBrake uses tab URLs</h2>
+      <ul>
+        <li>
+          <strong>Page navigation.</strong> Chrome applies FocusBrake's blocking rules in the
+          browser and redirects matching top-level navigations to FocusBrake's local blocked page.
+        </li>
+        <li>
+          <strong>Already-open tabs.</strong> When enforcing active blocks, such as when you enable
+          blocking, temporary access ends, or Chrome restarts, FocusBrake asks Chrome for open tabs
+          on the affected hosts. It checks their URLs against the active blocks and directly
+          redirects matching tabs to the local blocked page.
+        </li>
+        <li>
+          <strong>URL changes.</strong> Chrome can provide updated URLs for hosts FocusBrake has
+          permission to access, including Instagram under the required permission. FocusBrake checks
+          each URL it receives against active blocks. This lets it catch an in-page move into
+          YouTube Shorts even if YouTube changes the address without loading a new page.
+        </li>
+      </ul>
+      <p>
+        FocusBrake uses these URLs only to match active blocks. It does not store them or include
+        the original URL in the redirect. The blocked page receives the identifier of the managed
+        entry.
+      </p>
+
+      <h2>Website access and other permissions</h2>
+      <ul>
+        <li>
+          <strong>Required Instagram access.</strong> The installation permission covers
+          <code>instagram.com</code> and its subdomains. It supports compatibility with earlier
+          FocusBrake installations. A fresh install does not automatically block Instagram. Chrome
+          does not let FocusBrake release this required permission when you remove an Instagram
+          entry.
+        </li>
+        <li>
+          <strong>Optional access for sites you add.</strong> When you add a site that needs
+          additional access, FocusBrake asks Chrome for access to that site's hostnames and their
+          subdomains. The manifest allows requests for any HTTP or HTTPS website so you can choose
+          your own sites. Chrome grants this optional access per site. If you decline, the site is
+          not added.
+        </li>
+        <li>
+          <strong>YouTube Shorts.</strong> Chrome grants access to <code>youtube.com</code> and its
+          subdomains for a Shorts entry. The Shorts block applies only to URLs in the
+          <code>/shorts</code> section. If you also block the whole YouTube site, that separate
+          block covers Shorts too.
+        </li>
+      </ul>
+      <p>
+        FocusBrake requests that Chrome remove optional host access when you remove the last managed
+        entry that needs it. For example, YouTube and YouTube Shorts share the same access. Chrome
+        can decline a request to remove access. You can review and manage site access in
+        <code>chrome://extensions</code>.
+      </p>
+      <p>
+        FocusBrake also uses Chrome's blocking rules, storage and alarms permissions to redirect
+        navigations, save settings and resume blocks after temporary access.
+      </p>
+
+      <h2>Data collection and sharing</h2>
+      <p>
+        The extension processes tab URLs and settings locally in Chrome. It sends no user data to
+        the developer, external servers or third parties. FocusBrake does not sell or share user
+        data, use analytics or telemetry, or inject content scripts into websites. It does not read
+        page contents.
+      </p>
+
+      <h2>Chrome Web Store Limited Use</h2>
+      <p>
+        FocusBrake uses information from Chrome APIs solely to provide the user-facing blocking
+        features described in this policy and its Chrome Web Store listing. FocusBrake complies with
+        the Chrome Web Store User Data Policy, including its Limited Use requirements.
+      </p>
+
+      <h2>Retention and deletion</h2>
+      <p>
+        Your settings stay in your Chrome profile until you change or remove them or uninstall
+        FocusBrake. FocusBrake clears the temporary access deadline when it processes the end of the
+        access period. Removing a website in Settings deletes its saved entry, including its custom
+        display name and blocking settings. Uninstalling FocusBrake removes the extension's local
+        storage and its permissions from Chrome.
+      </p>
+
+      <h2>Changes to this policy</h2>
+      <p>
+        The effective date will be updated when this policy changes. Changes to how FocusBrake
+        handles data will be described in the extension's release notes.
+      </p>
+
+      <h2>Contact</h2>
+      <p>
+        For privacy questions, email
+        <a href="mailto:batuhanasmakaya@gmail.com">batuhanasmakaya@gmail.com</a>.
+      </p>
+
+      <footer>
+        <p>FocusBrake is an independent project.</p>
+      </footer>
+    </main>
+  </body>
+</html>
